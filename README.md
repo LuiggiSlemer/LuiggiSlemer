@@ -1,51 +1,43 @@
-# 👋 Olá, me chamo Luiggi!
+<!--
+  README de perfil do GitHub.
+  Antes de publicar, substitua:
+  SEU_USUARIO, LINK_DO_PROJETO_1, LINK_DO_PROJETO_2, SEU_LINKEDIN e SEU_EMAIL.
+  Remova os projetos que ainda não têm repositório público.
+-->
+<div align="center"> 👋 Olá! Eu sou Luiggi
+🎓 Estudante de Engenharia da Computação | Aspirante a profissional de TI
+Programação • Tecnologia • Automação • Suporte e resolução de problemas
+</div>
+🙋 Sobre mim
+- 🎓 Estudante do 8º semestre de Engenharia da Computação.
+- 💻 Tenho interesse em tecnologia, programação, suporte técnico e automação de tarefas.
+- 🚀 Busco uma oportunidade de entrada na área de TI para aprender, evoluir e contribuir com soluções.
+- 📚 Estou sempre estudando e desenvolvendo projetos para colocar meus conhecimentos em prática.
 
-🎓 Estudante do 8º semestre de Engenharia da Computação.
-
-Tenho interesse em tecnologia, programação, suporte técnico e desenvolvimento de soluções que facilitem tarefas do dia a dia. Atualmente, estou buscando uma oportunidade para ingressar profissionalmente na área de TI e aprimorar meus conhecimentos.
-
-## 🚀 Tecnologias e ferramentas
-
-- Python
+🛠️ Tecnologias e ferramentas
+<div align="center"><img src="https://skillicons.dev/icons?i=python,js,git,github,vscode" alt="Tecnologias: Python, JavaScript, Git, GitHub e VS Code" /></div>📚 Atualmente estudando
+- Lógica de programação e desenvolvimento
+- Python e JavaScript
 - Git e GitHub
-- Excel
-- JavaScript (em aprendizado)
+- Fundamentos de Engenharia da Computação
+🚀 Projetos em destaque
+Troque os links abaixo pelos endereços dos seus repositórios. Apague os cartões de projetos que ainda não publicou.
 
-## 📚 Atualmente estudando
+🎮 Catálogo de Jogos
+Aplicação de catálogo para organizar jogos e plataformas, com detalhes e informações dos títulos.
 
-- Engenharia da Computação
-- Programação
-- Desenvolvimento de aplicações
-- Tecnologia e suporte de TI
+🔗 Ver repositório
+⚙️ Projetos acadêmicos
+Exercícios e projetos desenvolvidos durante a graduação, praticando lógica, programação e conceitos de computação.
 
-## 🎯 Objetivo
-
-Conquistar minha primeira oportunidade profissional na área de Tecnologia da Informação, desenvolver minhas habilidades e contribuir com soluções e projetos.
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LuiggiSlemer&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuiggiSlemer&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-## 💻 Tecnologias
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
-
-## 🚀 Projetos em destaque
-
-### 🎮 Catálogo de Jogos
-Aplicação desenvolvida para organizar jogos por plataforma, com informações, imagens e notas.
-
-### 💻 Projetos acadêmicos
-Projetos desenvolvidos durante a graduação em Engenharia da Computação, envolvendo programação, lógica e tecnologia.
-
-### ⚙️ Automação
-Projetos e soluções voltados à automatização de tarefas e otimização de processos.
+🔗 Ver repositório
+📊 GitHub Stats
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=LuiggiSlemer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuiggiSlemer&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" /></div>🔥 GitHub Streak
+<div align="center"><img src="https://streak-stats.demolab.com?user=LuiggiSlemer&theme=tokyonight&hide_border=true" alt="Sequência de contribuições no GitHub" /></div>📈 Gráfico de contribuições
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=LuiggiSlemer&theme=tokyo-night&hide_border=true" alt="Gráfico de contribuições" /></div>📫 Contato
+<div align="center"><a href="[SEU_LINKEDIN](https://www.linkedin.com/in/luiggislemer/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:luiggib.2003@yahoo.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+</div><div align="center">
+💡 Aprendendo, desenvolvendo e evoluindo um projeto de cada vez.
+</div>
