@@ -9,7 +9,10 @@ Tenho interesse em tecnologia, programação, suporte técnico e desenvolvimento
 - Python
 - Git e GitHub
 - Excel
-- JavaScript (em aprendizado)
+- JavaScript 
+- C#
+- C++
+- HTML
 
 ## 📚 Atualmente estudando
 
